@@ -36,16 +36,16 @@ Notes:
 
 - Your folders won't actually be folders on the ESP's storage. For instance if you upload `http/js/test.js` and `http/js/test2.js`, two separate files will be created in the root directory of your ESP and these files will have the whole path as their actual file name, meaning the file name will contain slashes. 
 
-So this: 
-```
-.
-├── http
-│   └── js
-│       ├── test.js
-│       └── test2.js
-├── HttpServer.lua
-└── init.lua
-```
+    So this: 
+    ```
+    .
+    ├── http
+    │   └── js
+    │       ├── test.js
+    │       └── test2.js
+    ├── HttpServer.lua
+    └── init.lua
+    ```
 would become this:
 
 ```
