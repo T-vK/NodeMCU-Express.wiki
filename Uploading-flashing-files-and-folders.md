@@ -46,12 +46,12 @@ Notes:
     ├── HttpServer.lua
     └── init.lua
     ```
-would become this:
+    would become this:
 
-```
-.
-├── http/js/test.js
-├── http/js/test2.js
-├── HttpServer.lua
-└── init.lua
-```
+    ```
+    .
+    ├── http/js/test.js
+    ├── http/js/test2.js
+    ├── HttpServer.lua
+    └── init.lua
+    ```
