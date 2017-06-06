@@ -1,5 +1,7 @@
 For uploading your folders and files, I can highly recommend [NodeMCU-Tool](https://github.com/AndiDittrich/NodeMCU-Tool). A tool that I can not recommend is `ESplorer`. Although it has a graphical user interface, it is terribly buggy. 
 
+# NodeMCU-Tool
+
 ## Installing NodeMCU-Tool
 To install NodeMCU-Tool, simply install [NodeJS](https://nodejs.org/). Then open a terminal or command prompt and install node-gyp as described [here](https://github.com/nodejs/node-gyp#installation). Then run `npm install nodemcu-tool -g`. 
 
